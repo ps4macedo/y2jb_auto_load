@@ -1,0 +1,24 @@
+[naRaiz] Rootdir elevado. Procurando naRaiz.zip em /mnt/usb0-3
+[naRaiz] naRaiz.zip encontrado em: /mnt/usb0/naRaiz.zip
+[naRaiz] Iniciando extração de /mnt/usb0/naRaiz.zip para Raiz do PS5 (/)
+[naRaiz] Abrindo zip: /mnt/usb0/naRaiz.zip
+[naRaiz] Diretório criado: /data/
+[naRaiz] Diretório criado: /data/ps5_autoloader/
+[naRaiz] Arquivo extraído: data/ps5_autoloader/autoload.txt -> /data/ps5_autoloader/autoload.txt
+[naRaiz] Arquivo extraído: data/ps5_autoloader/etaHEN_v2.4B.elf -> /data/ps5_autoloader/etaHEN_v2.4B.elf
+[naRaiz] Arquivo extraído: data/ps5_autoloader/ftpsrv-ps5_v0.14.2.elf -> /data/ps5_autoloader/ftpsrv-ps5_v0.14.2.elf
+[naRaiz] Diretório criado: /user/
+[naRaiz] Diretório criado: /user/appmeta/
+[naRaiz] Diretório criado: /user/appmeta/PPSA01650/
+[naRaiz] Arquivo extraído: user/appmeta/PPSA01650/icon0.dds -> /user/appmeta/PPSA01650/icon0.dds
+[naRaiz] Arquivo extraído: user/appmeta/PPSA01650/icon0.png -> /user/appmeta/PPSA01650/icon0.png
+[naRaiz] Arquivo extraído: user/appmeta/PPSA01650/param.json -> /user/appmeta/PPSA01650/param.json
+[naRaiz] Arquivo extraído: user/appmeta/PPSA01650/pic0.dds -> /user/appmeta/PPSA01650/pic0.dds
+[naRaiz] Arquivo extraído: user/appmeta/PPSA01650/pic0.png -> /user/appmeta/PPSA01650/pic0.png
+[naRaiz] Arquivo extraído: user/appmeta/PPSA01650/pic1.dds -> /user/appmeta/PPSA01650/pic1.dds
+[naRaiz] Arquivo extraído: user/appmeta/PPSA01650/pic2.dds -> /user/appmeta/PPSA01650/pic2.dds
+[naRaiz] Arquivo extraído: user/appmeta/PPSA01650/save_data.png -> /user/appmeta/PPSA01650/save_data.png
+[naRaiz] Diretório criado: /user/download/
+[naRaiz] Diretório criado: /user/download/PPSA01650/
+[naRaiz] Arquivo extraído: user/download/PPSA01650/download0.dat -> /user/download/PPSA01650/download0.dat
+[naRaiz] Extração concluída com sucesso a partir de /mnt/usb0/naRaiz.zip
